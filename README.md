@@ -12,6 +12,11 @@
 	cd backend
 	```
 
+3. Install module Go yang dibutuhkan:
+	```bash
+	go mod tidy
+	```
+
 3. Jalankan migration untuk membuat tabel yang diperlukan:
    
 	(Pastikan sudah mengatur koneksi database di file konfigurasi jika ada)
